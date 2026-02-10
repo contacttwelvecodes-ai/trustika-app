@@ -1,0 +1,8 @@
+# Website common
+website/node_modules/
+website/dist/
+website/build/
+website/.next/
+website/.vercel/
+website/.env
+website/.env.*
