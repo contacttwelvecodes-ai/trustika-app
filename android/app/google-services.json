@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235367123778",
+    "project_id": "trustika-e014f",
+    "storage_bucket": "trustika-e014f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235367123778:android:671f652f606cffc33e56db",
+        "android_client_info": {
+          "package_name": "com.trustika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1plS4MbV9vbVPbfcMdzz_ZbailmKgBag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
